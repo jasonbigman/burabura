@@ -1,0 +1,114 @@
+[
+  {
+    "id": "bear-pond-espresso",
+    "name": "Bear Pond Espresso",
+    "nameJp": "ベアポンドエスプレッソ",
+    "type": "cafe",
+    "cuisine": "Coffee",
+    "priceRange": "¥¥",
+    "neighborhoodId": "shimokitazawa",
+    "mustTry": ["Dirty coffee", "Angel Stain espresso"],
+    "coordinates": {
+      "lat": 35.6605,
+      "lng": 139.6675
+    },
+    "description": "Legendary coffee shop known for its meticulous barista and exceptional espresso. The owner is particular about who he serves.",
+    "hours": "12:00-18:00 (Irregular holidays)"
+  },
+  {
+    "id": "shirohige-cream-puff",
+    "name": "Shirohige's Cream Puff Factory",
+    "nameJp": "白髭のシュークリーム工房",
+    "type": "bakery",
+    "cuisine": "Desserts",
+    "priceRange": "¥¥",
+    "neighborhoodId": "shimokitazawa",
+    "mustTry": ["Totoro cream puffs"],
+    "coordinates": {
+      "lat": 35.6598,
+      "lng": 139.6652
+    },
+    "description": "Official Totoro cream puff shop. Adorable and delicious, these cream puffs are shaped like the beloved Studio Ghibli character.",
+    "hours": "10:30-19:00 (Closed Tuesdays)"
+  },
+  {
+    "id": "flamingo",
+    "name": "Flamingo",
+    "nameJp": "フラミンゴ",
+    "type": "izakaya",
+    "cuisine": "Japanese tapas",
+    "priceRange": "¥¥",
+    "neighborhoodId": "shimokitazawa",
+    "mustTry": ["Yakitori", "Potato salad", "Highball"],
+    "coordinates": {
+      "lat": 35.6612,
+      "lng": 139.6688
+    },
+    "description": "Cozy standing bar popular with locals. Great for casual drinks and small plates.",
+    "hours": "17:00-24:00"
+  },
+  {
+    "id": "kayaba-coffee",
+    "name": "Kayaba Coffee",
+    "nameJp": "カヤバ珈琲",
+    "type": "cafe",
+    "cuisine": "Coffee & Light meals",
+    "priceRange": "¥¥",
+    "neighborhoodId": "yanaka",
+    "mustTry": ["Tamago sando (egg sandwich)", "House blend coffee"],
+    "coordinates": {
+      "lat": 35.7225,
+      "lng": 139.7695
+    },
+    "description": "Historic kissaten (coffee shop) established in 1938. Classic Showa-era atmosphere with wooden interiors and nostalgic vibes.",
+    "hours": "8:00-18:00 (Closed Mondays)"
+  },
+  {
+    "id": "yanaka-beer-hall",
+    "name": "Yanaka Beer Hall",
+    "nameJp": "谷中ビアホール",
+    "type": "bar",
+    "cuisine": "Craft beer",
+    "priceRange": "¥¥",
+    "neighborhoodId": "yanaka",
+    "mustTry": ["Local craft beers", "Beer flight"],
+    "coordinates": {
+      "lat": 35.7235,
+      "lng": 139.7672
+    },
+    "description": "Craft beer bar in a renovated traditional house. Great selection of Japanese craft beers.",
+    "hours": "15:00-22:00"
+  },
+  {
+    "id": "yanaka-senbei",
+    "name": "Yanaka Senbei",
+    "nameJp": "谷中せんべい",
+    "type": "street-food",
+    "cuisine": "Rice crackers",
+    "priceRange": "¥",
+    "neighborhoodId": "yanaka",
+    "mustTry": ["Fresh-grilled senbei", "Handmade varieties"],
+    "coordinates": {
+      "lat": 35.7248,
+      "lng": 139.7668
+    },
+    "description": "Traditional rice cracker shop along Yanaka Ginza. Watch them being made and enjoy warm, freshly grilled senbei.",
+    "hours": "10:00-18:00"
+  },
+  {
+    "id": "hatsune-ya",
+    "name": "Hatsune-ya",
+    "nameJp": "はつね家",
+    "type": "restaurant",
+    "cuisine": "Kushikatsu",
+    "priceRange": "¥¥",
+    "neighborhoodId": "yanaka",
+    "mustTry": ["Assorted kushikatsu set", "Seasonal vegetables"],
+    "coordinates": {
+      "lat": 35.7238,
+      "lng": 139.7675
+    },
+    "description": "Family-run kushikatsu (deep-fried skewers) restaurant in a 100-year-old building. Warm hospitality and homey atmosphere.",
+    "hours": "17:00-22:00 (Closed Wednesdays)"
+  }
+]

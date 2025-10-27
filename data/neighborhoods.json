@@ -1,0 +1,28 @@
+[
+  {
+    "id": "shimokitazawa",
+    "name": "Shimokitazawa",
+    "nameJp": "下北沢",
+    "description": "A bohemian neighborhood known for its vintage shops, indie theaters, cozy cafes, and vibrant youth culture. The winding streets are perfect for aimless wandering.",
+    "bestTime": "Afternoon to evening",
+    "walkingTime": "2-3 hours",
+    "vibe": ["artsy", "vintage", "cafe-culture", "indie", "bohemian"],
+    "coordinates": {
+      "lat": 35.6615,
+      "lng": 139.6681
+    }
+  },
+  {
+    "id": "yanaka",
+    "name": "Yanaka",
+    "nameJp": "谷中",
+    "description": "One of Tokyo's few districts to survive WWII bombing, Yanaka retains the atmosphere of old Tokyo with its traditional shops, temples, and narrow streets. Famous for its charming cat culture and street food.",
+    "bestTime": "Morning to early afternoon",
+    "walkingTime": "2-3 hours",
+    "vibe": ["traditional", "temples", "cats", "old-tokyo", "peaceful"],
+    "coordinates": {
+      "lat": 35.7243,
+      "lng": 139.7678
+    }
+  }
+]

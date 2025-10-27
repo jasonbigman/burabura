@@ -1,0 +1,269 @@
+[
+  {
+    "id": "shimokita-morning",
+    "neighborhoodId": "shimokitazawa",
+    "title": "Morning Coffee & Vintage Hunt",
+    "description": "Start your day with exceptional coffee, then explore vintage shops and indie boutiques in Tokyo's coolest neighborhood.",
+    "duration": "3 hours",
+    "distance": "2.5 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "food",
+        "foodSpotId": "bear-pond-espresso",
+        "name": "Bear Pond Espresso",
+        "nameJp": "ベアポンドエスプレッソ",
+        "time": "9:00 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.6605,
+          "lng": 139.6675
+        },
+        "description": "Start with world-class espresso from this legendary coffee shop. Arrive early to avoid crowds.",
+        "notes": "Cash only. The owner is particular, so be respectful and patient."
+      },
+      {
+        "type": "shop",
+        "name": "New York Joe Exchange",
+        "nameJp": "ニューヨークジョーエクスチェンジ",
+        "time": "10:00 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.6618,
+          "lng": 139.6678
+        },
+        "description": "Multi-floor vintage clothing paradise. Overwhelming selection of American vintage wear.",
+        "notes": "Can sell your clothes here too!"
+      },
+      {
+        "type": "shop",
+        "name": "Village Vanguard",
+        "nameJp": "ヴィレッジヴァンガード",
+        "time": "11:00 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.6610,
+          "lng": 139.6685
+        },
+        "description": "Quirky bookstore and variety shop with unique gifts, books, and pop culture items.",
+        "notes": "Great for souvenirs and oddities"
+      },
+      {
+        "type": "food",
+        "foodSpotId": "shirohige-cream-puff",
+        "name": "Shirohige's Cream Puff Factory",
+        "nameJp": "白髭のシュークリーム工房",
+        "time": "12:00 PM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 35.6598,
+          "lng": 139.6652
+        },
+        "description": "End with adorable Totoro cream puffs. Perfect Instagram moment and delicious treat.",
+        "notes": "Can get busy on weekends. Eat-in cafe available upstairs."
+      }
+    ],
+    "tips": [
+      "Shimokitazawa Station has two exits - use the South exit",
+      "The neighborhood is a maze, so embrace getting lost",
+      "Many shops open late (11am or noon)"
+    ]
+  },
+  {
+    "id": "shimokita-evening",
+    "neighborhoodId": "shimokitazawa",
+    "title": "Evening Izakaya Hop",
+    "description": "Experience local nightlife with cozy bars, small plates, and the bohemian evening atmosphere.",
+    "duration": "2.5 hours",
+    "distance": "1.5 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "attraction",
+        "name": "Shimokitazawa Station Area",
+        "nameJp": "下北沢駅周辺",
+        "time": "17:00 PM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.6615,
+          "lng": 139.6681
+        },
+        "description": "Stroll through the evening streets as shops light up and locals emerge for the night.",
+        "notes": "Golden hour is beautiful here"
+      },
+      {
+        "type": "food",
+        "foodSpotId": "flamingo",
+        "name": "Flamingo",
+        "nameJp": "フラミンゴ",
+        "time": "18:00 PM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 35.6612,
+          "lng": 139.6688
+        },
+        "description": "Standing izakaya popular with locals. Order yakitori and highballs like a regular.",
+        "notes": "Standing room only, very casual atmosphere"
+      },
+      {
+        "type": "attraction",
+        "name": "Night Walk",
+        "nameJp": "夜の散歩",
+        "time": "19:30 PM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.6608,
+          "lng": 139.6670
+        },
+        "description": "Wander the backstreets and discover tiny bars and music venues lit by lanterns.",
+        "notes": "Some bars are regulars-only, but many welcome visitors"
+      }
+    ],
+    "tips": [
+      "Bars and izakaya get busy after 7pm",
+      "Cash is king in this neighborhood",
+      "Don't be afraid to duck into small bars"
+    ]
+  },
+  {
+    "id": "yanaka-heritage",
+    "neighborhoodId": "yanaka",
+    "title": "Old Tokyo Temple Walk",
+    "description": "Discover the charm of old Tokyo through temple grounds, traditional shops, and the famous Yanaka Ginza shopping street.",
+    "duration": "3 hours",
+    "distance": "3 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "food",
+        "foodSpotId": "kayaba-coffee",
+        "name": "Kayaba Coffee",
+        "nameJp": "カヤバ珈琲",
+        "time": "9:00 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.7225,
+          "lng": 139.7695
+        },
+        "description": "Start at this historic 1938 kissaten. Order the famous tamago sando and house blend.",
+        "notes": "Arrives early on weekends. Cash only."
+      },
+      {
+        "type": "temple",
+        "name": "Yanaka Cemetery",
+        "nameJp": "谷中霊園",
+        "time": "10:00 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.7215,
+          "lng": 139.7688
+        },
+        "description": "Peaceful cemetery with cherry blossom lined paths. Final resting place of the last shogun.",
+        "notes": "Beautiful during cherry blossom season"
+      },
+      {
+        "type": "temple",
+        "name": "Tennoji Temple",
+        "nameJp": "天王寺",
+        "time": "11:00 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.7242,
+          "lng": 139.7665
+        },
+        "description": "Historic temple with a large bronze Buddha statue. Quiet and contemplative atmosphere.",
+        "notes": "Free entry"
+      },
+      {
+        "type": "attraction",
+        "name": "Yanaka Ginza",
+        "nameJp": "谷中銀座",
+        "time": "11:45 AM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 35.7248,
+          "lng": 139.7668
+        },
+        "description": "Walk down the famous 'Sunset Steps' to this charming shopping street lined with traditional shops.",
+        "notes": "Many cats! Known as cat street. Great for street food."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "yanaka-senbei",
+        "name": "Yanaka Senbei",
+        "nameJp": "谷中せんべい",
+        "time": "12:15 PM",
+        "duration": "15 min",
+        "coordinates": {
+          "lat": 35.7248,
+          "lng": 139.7668
+        },
+        "description": "Try fresh-grilled rice crackers on Yanaka Ginza. Watch them being made by hand.",
+        "notes": "Perfect street food snack"
+      }
+    ],
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Best visited on weekday mornings to avoid crowds",
+      "Bring cash - many shops don't accept cards",
+      "Keep an eye out for local cats - they're everywhere!"
+    ]
+  },
+  {
+    "id": "yanaka-evening",
+    "neighborhoodId": "yanaka",
+    "title": "Craft Beer & Traditional Dinner",
+    "description": "Experience Yanaka's evening charm with craft beer and traditional kushikatsu in historic settings.",
+    "duration": "2.5 hours",
+    "distance": "1 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "food",
+        "foodSpotId": "yanaka-beer-hall",
+        "name": "Yanaka Beer Hall",
+        "nameJp": "谷中ビアホール",
+        "time": "17:00 PM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 35.7235,
+          "lng": 139.7672
+        },
+        "description": "Start with Japanese craft beers in a renovated traditional house. Try a flight to sample varieties.",
+        "notes": "Indoor and outdoor seating available"
+      },
+      {
+        "type": "attraction",
+        "name": "Evening Stroll",
+        "nameJp": "夕方の散歩",
+        "time": "18:15 PM",
+        "duration": "15 min",
+        "coordinates": {
+          "lat": 35.7240,
+          "lng": 139.7673
+        },
+        "description": "Walk through the quiet evening streets as temple bells ring and lanterns light up.",
+        "notes": "Golden hour photography opportunities"
+      },
+      {
+        "type": "food",
+        "foodSpotId": "hatsune-ya",
+        "name": "Hatsune-ya",
+        "nameJp": "はつね家",
+        "time": "18:45 PM",
+        "duration": "75 min",
+        "coordinates": {
+          "lat": 35.7238,
+          "lng": 139.7675
+        },
+        "description": "End with kushikatsu dinner in a century-old building. Order the assorted set and seasonal specials.",
+        "notes": "Reservations recommended on weekends"
+      }
+    ],
+    "tips": [
+      "This itinerary works best Thursday-Saturday",
+      "Both spots can fill up, consider arriving right when they open",
+      "The neighborhood feels very different at night - quiet and atmospheric"
+    ]
+  }
+]
