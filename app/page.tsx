@@ -14,16 +14,16 @@ export default function Home() {
         {/* Hero Section */}
         <div className="mb-12 text-center">
           <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-            Discover Tokyo by Walking
+            Discover Kyoto by Walking
           </h2>
           <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            Explore curated walking itineraries through Tokyo's most charming neighborhoods.
-            Find hidden cafes, local food spots, and authentic experiences.
+            Explore curated walking itineraries through Kyoto&apos;s most enchanting neighborhoods.
+            Discover ancient temples, matcha tea houses, and hidden cultural gems.
           </p>
         </div>
 
         {/* Neighborhoods Grid */}
-        <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-2 lg:gap-12">
           {neighborhoods.map((neighborhood) => (
             <Link
               key={neighborhood.id}
@@ -104,7 +104,7 @@ export default function Home() {
       <footer className="mt-16 border-t bg-white">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
           <p className="text-center text-sm text-gray-500">
-            Built for wanderers who love walking, exploring, and eating their way through Tokyo
+            Built for wanderers who love walking, exploring, and eating their way through Kyoto
           </p>
         </div>
       </footer>

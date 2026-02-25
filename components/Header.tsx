@@ -7,7 +7,7 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <Link href="/">
             <h1 className="text-3xl font-bold tracking-tight text-gray-900 hover:text-orange-600 transition-colors">
-              ぶらぶら Burabura
+              ぶらぶら Burabura Kyoto
             </h1>
           </Link>
           <nav className="flex items-center gap-6">

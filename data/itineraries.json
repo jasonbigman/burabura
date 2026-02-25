@@ -1,269 +1,620 @@
 [
   {
-    "id": "shimokita-morning",
-    "neighborhoodId": "shimokitazawa",
-    "title": "Morning Coffee & Vintage Hunt",
-    "description": "Start your day with exceptional coffee, then explore vintage shops and indie boutiques in Tokyo's coolest neighborhood.",
+    "id": "higashiyama-morning",
+    "neighborhoodId": "higashiyama",
+    "title": "Morning Temple & Tea Walk",
+    "description": "Explore Kyoto's most iconic historic lanes before the crowds arrive, with stops at ancient temples, traditional tea shops, and a world-famous coffee spot.",
+    "duration": "3.5 hours",
+    "distance": "3 km",
+    "difficulty": "moderate",
+    "stops": [
+      {
+        "type": "temple",
+        "name": "Kiyomizu-dera",
+        "nameJp": "清水寺",
+        "time": "8:00 AM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 34.9949,
+          "lng": 135.7850
+        },
+        "description": "Start early at Kyoto's most celebrated temple. The wooden stage offers sweeping views of the city and surrounding hills.",
+        "notes": "Opens at 6:00 AM. Arrive early for fewer crowds and beautiful morning light."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "arabica-higashiyama",
+        "name": "% Arabica Kyoto Higashiyama",
+        "nameJp": "アラビカ京都東山",
+        "time": "9:15 AM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 34.9952,
+          "lng": 135.7850
+        },
+        "description": "Grab a latte at this iconic minimalist coffee shop with the Yasaka Pagoda as your backdrop.",
+        "notes": "Popular spot - lines form quickly after 9 AM."
+      },
+      {
+        "type": "attraction",
+        "name": "Ninenzaka & Sannenzaka",
+        "nameJp": "二年坂・三年坂",
+        "time": "9:45 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 34.9981,
+          "lng": 135.7810
+        },
+        "description": "Stroll down these beautifully preserved stone-paved slopes lined with traditional shops and machiya houses.",
+        "notes": "Legend says if you stumble on Sannenzaka, you'll have 3 years of bad luck!"
+      },
+      {
+        "type": "food",
+        "foodSpotId": "kasagiya",
+        "name": "Kasagiya",
+        "nameJp": "かさぎ屋",
+        "time": "10:20 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 34.9981,
+          "lng": 135.7807
+        },
+        "description": "Rest at this century-old tea shop for matcha and mitarashi dango. A perfect pause on the historic lanes.",
+        "notes": "Small shop with limited seating. Cash only."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "omen-kodaiji",
+        "name": "Omen Kodaiji",
+        "nameJp": "おめん 高台寺店",
+        "time": "11:00 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 34.9996,
+          "lng": 135.7796
+        },
+        "description": "Finish with a hearty bowl of Kyoto's famous handmade udon with fresh seasonal vegetables.",
+        "notes": "Lunch rush starts around 11:30 - arrive early for quicker seating."
+      }
+    ],
+    "tips": [
+      "Wear comfortable shoes - the stone lanes can be steep and slippery",
+      "Visit Kiyomizu-dera at opening for the best experience",
+      "Many shops on Ninenzaka open around 9-10 AM",
+      "Bring cash - some traditional shops don't accept cards"
+    ]
+  },
+  {
+    "id": "higashiyama-evening",
+    "neighborhoodId": "higashiyama",
+    "title": "Sunset & Night Illumination",
+    "description": "Experience Higashiyama's magical transformation at dusk, when lanterns light up the ancient streets and temples glow under seasonal illuminations.",
+    "duration": "2.5 hours",
+    "distance": "2 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "temple",
+        "name": "Kodaiji Temple",
+        "nameJp": "高台寺",
+        "time": "5:00 PM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 34.9999,
+          "lng": 135.7808
+        },
+        "description": "Visit this elegant temple built in memory of Toyotomi Hideyoshi. Beautiful zen gardens and seasonal light-ups.",
+        "notes": "Evening illuminations during spring and autumn are spectacular."
+      },
+      {
+        "type": "attraction",
+        "name": "Ishibei-koji Alley",
+        "nameJp": "石塀小路",
+        "time": "6:00 PM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 34.9988,
+          "lng": 135.7802
+        },
+        "description": "Wander this hidden cobblestone alley lined with traditional ryokan and restaurants. One of Kyoto's most atmospheric spots at dusk.",
+        "notes": "Please be quiet and respectful - it's a residential area. No photography of people."
+      },
+      {
+        "type": "attraction",
+        "name": "Yasaka Shrine",
+        "nameJp": "八坂神社",
+        "time": "6:30 PM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.0036,
+          "lng": 135.7785
+        },
+        "description": "The iconic shrine at the heart of Gion, beautifully lit at night. Stroll through the lantern-lined paths of Maruyama Park behind it.",
+        "notes": "Free entry, open 24 hours. The park is lovely for an evening walk."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "omen-kodaiji",
+        "name": "Omen Kodaiji",
+        "nameJp": "おめん 高台寺店",
+        "time": "7:15 PM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 34.9996,
+          "lng": 135.7796
+        },
+        "description": "End with a warm bowl of handmade udon after a magical evening walk through the historic district.",
+        "notes": "Last order at 20:30."
+      }
+    ],
+    "tips": [
+      "Check temple websites for seasonal illumination schedules",
+      "Carry a small flashlight for darker side streets",
+      "The area transforms beautifully after dark - take your time",
+      "Evenings are much less crowded than daytime"
+    ]
+  },
+  {
+    "id": "arashiyama-nature",
+    "neighborhoodId": "arashiyama",
+    "title": "Bamboo & Riverside Morning",
+    "description": "Walk through the world-famous bamboo grove, visit serene temple gardens, and enjoy riverside scenery with stops at unique cafes.",
+    "duration": "4 hours",
+    "distance": "4 km",
+    "difficulty": "moderate",
+    "stops": [
+      {
+        "type": "attraction",
+        "name": "Bamboo Grove",
+        "nameJp": "竹林の小径",
+        "time": "8:00 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.0170,
+          "lng": 135.6713
+        },
+        "description": "Walk through the towering bamboo forest, one of Kyoto's most iconic sights. The rustling bamboo creates an otherworldly atmosphere.",
+        "notes": "Arrive before 9 AM to experience it with fewer crowds. Early morning light is magical."
+      },
+      {
+        "type": "temple",
+        "name": "Tenryu-ji Temple",
+        "nameJp": "天龍寺",
+        "time": "8:45 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.0155,
+          "lng": 135.6738
+        },
+        "description": "UNESCO World Heritage temple with one of Japan's finest zen gardens. The borrowed scenery of the Arashiyama mountains is breathtaking.",
+        "notes": "¥500 for garden, ¥800 including main hall. Opens at 8:30 AM."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "yojiya-cafe-arashiyama",
+        "name": "Yojiya Cafe Arashiyama",
+        "nameJp": "よーじやカフェ 嵐山",
+        "time": "9:45 AM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.0137,
+          "lng": 135.6717
+        },
+        "description": "Enjoy a matcha cappuccino featuring the iconic Yojiya face art, with views of the Hozu River.",
+        "notes": "Window seats have the best river views - worth a short wait."
+      },
+      {
+        "type": "viewpoint",
+        "name": "Togetsukyo Bridge",
+        "nameJp": "渡月橋",
+        "time": "10:30 AM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 35.0106,
+          "lng": 135.6777
+        },
+        "description": "Cross Arashiyama's iconic bridge spanning the Hozu River, with mountains framing the scene perfectly.",
+        "notes": "Stunning during cherry blossom and autumn foliage seasons."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "unagi-hirokawa",
+        "name": "Hirokawa",
+        "nameJp": "廣川",
+        "time": "11:30 AM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 35.0142,
+          "lng": 135.6725
+        },
+        "description": "Reward yourself with Michelin-starred charcoal-grilled unagi. The rich, sweet flavors are unforgettable.",
+        "notes": "Arrives early - lines can be very long. No reservations for lunch."
+      }
+    ],
+    "tips": [
+      "Start as early as possible to beat the crowds at the bamboo grove",
+      "Rent a bicycle near the station for an alternative way to explore",
+      "The area is gorgeous in all seasons but especially spring and autumn",
+      "Bring water - the walk can be long and there are few vending machines on the bamboo path"
+    ]
+  },
+  {
+    "id": "arashiyama-afternoon",
+    "neighborhoodId": "arashiyama",
+    "title": "Hidden Temples & Sweets Stroll",
+    "description": "Escape the main tourist trail to discover Arashiyama's quieter temples, moss-covered gardens, and charming local cafes.",
     "duration": "3 hours",
     "distance": "2.5 km",
     "difficulty": "easy",
     "stops": [
       {
-        "type": "food",
-        "foodSpotId": "bear-pond-espresso",
-        "name": "Bear Pond Espresso",
-        "nameJp": "ベアポンドエスプレッソ",
-        "time": "9:00 AM",
+        "type": "temple",
+        "name": "Gioji Temple",
+        "nameJp": "祇王寺",
+        "time": "1:00 PM",
         "duration": "30 min",
         "coordinates": {
-          "lat": 35.6605,
-          "lng": 139.6675
+          "lat": 35.0224,
+          "lng": 135.6690
         },
-        "description": "Start with world-class espresso from this legendary coffee shop. Arrive early to avoid crowds.",
-        "notes": "Cash only. The owner is particular, so be respectful and patient."
+        "description": "A tiny, moss-covered paradise tucked away in the hills. One of Kyoto's most serene and photogenic spots.",
+        "notes": "¥300 entry. Small and intimate - rarely crowded even in peak season."
       },
       {
-        "type": "shop",
-        "name": "New York Joe Exchange",
-        "nameJp": "ニューヨークジョーエクスチェンジ",
-        "time": "10:00 AM",
-        "duration": "45 min",
-        "coordinates": {
-          "lat": 35.6618,
-          "lng": 139.6678
-        },
-        "description": "Multi-floor vintage clothing paradise. Overwhelming selection of American vintage wear.",
-        "notes": "Can sell your clothes here too!"
-      },
-      {
-        "type": "shop",
-        "name": "Village Vanguard",
-        "nameJp": "ヴィレッジヴァンガード",
-        "time": "11:00 AM",
+        "type": "temple",
+        "name": "Adashino Nenbutsu-ji",
+        "nameJp": "化野念仏寺",
+        "time": "1:45 PM",
         "duration": "30 min",
         "coordinates": {
-          "lat": 35.6610,
-          "lng": 139.6685
+          "lat": 35.0240,
+          "lng": 135.6658
         },
-        "description": "Quirky bookstore and variety shop with unique gifts, books, and pop culture items.",
-        "notes": "Great for souvenirs and oddities"
+        "description": "Hauntingly beautiful temple with thousands of stone Buddhist statues nestled among bamboo. A deeply moving place.",
+        "notes": "¥500 entry. Particularly atmospheric in the rain."
       },
       {
         "type": "food",
-        "foodSpotId": "shirohige-cream-puff",
-        "name": "Shirohige's Cream Puff Factory",
-        "nameJp": "白髭のシュークリーム工房",
-        "time": "12:00 PM",
+        "foodSpotId": "sagano-yu",
+        "name": "Sagano-yu",
+        "nameJp": "嵯峨野湯",
+        "time": "2:30 PM",
+        "duration": "40 min",
+        "coordinates": {
+          "lat": 35.0152,
+          "lng": 135.6732
+        },
+        "description": "Relax at this converted bathhouse cafe. The tofu cheesecake and matcha parfait are local favorites.",
+        "notes": "Closed Wednesdays. The original bath tiles and fixtures are still visible inside."
+      },
+      {
+        "type": "attraction",
+        "name": "Kimono Forest",
+        "nameJp": "キモノフォレスト",
+        "time": "3:30 PM",
         "duration": "20 min",
         "coordinates": {
-          "lat": 35.6598,
-          "lng": 139.6652
+          "lat": 35.0116,
+          "lng": 135.6803
         },
-        "description": "End with adorable Totoro cream puffs. Perfect Instagram moment and delicious treat.",
-        "notes": "Can get busy on weekends. Eat-in cafe available upstairs."
+        "description": "End at this art installation of 600 kimono fabric pillars at Randen Arashiyama Station. Magical when lit up at dusk.",
+        "notes": "Free to visit. Illuminated until 9 PM."
       }
     ],
     "tips": [
-      "Shimokitazawa Station has two exits - use the South exit",
-      "The neighborhood is a maze, so embrace getting lost",
-      "Many shops open late (11am or noon)"
+      "This route goes north from the main area - less crowded but more rewarding",
+      "The walk to Gioji and Adashino passes through quiet residential streets",
+      "Combine with the morning bamboo itinerary for a full Arashiyama day",
+      "Autumn colors at Gioji are among the best in all of Kyoto"
     ]
   },
   {
-    "id": "shimokita-evening",
-    "neighborhoodId": "shimokitazawa",
-    "title": "Evening Izakaya Hop",
-    "description": "Experience local nightlife with cozy bars, small plates, and the bohemian evening atmosphere.",
+    "id": "gion-evening",
+    "neighborhoodId": "gion",
+    "title": "Gion Twilight & Nightlife Walk",
+    "description": "Discover the enchanting side of Kyoto's geisha district at dusk, with traditional teahouses, atmospheric alleyways, and exquisite food and drink.",
+    "duration": "3 hours",
+    "distance": "2 km",
+    "difficulty": "easy",
+    "stops": [
+      {
+        "type": "attraction",
+        "name": "Hanamikoji Street",
+        "nameJp": "花見小路通",
+        "time": "5:00 PM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.0019,
+          "lng": 135.7747
+        },
+        "description": "Walk the main street of Gion lined with exclusive teahouses and restaurants. At dusk, you may spot maiko heading to appointments.",
+        "notes": "Photography of geiko and maiko is discouraged. Be respectful of their privacy."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "gion-tsujiri",
+        "name": "Gion Tsujiri",
+        "nameJp": "祇園辻利",
+        "time": "5:40 PM",
+        "duration": "30 min",
+        "coordinates": {
+          "lat": 35.0037,
+          "lng": 135.7747
+        },
+        "description": "Indulge in a premium matcha parfait from this historic tea merchant. The matcha here is some of the finest in Kyoto.",
+        "notes": "The main floor sells tea and sweets to go. Cafe is upstairs."
+      },
+      {
+        "type": "attraction",
+        "name": "Shirakawa Canal",
+        "nameJp": "白川",
+        "time": "6:20 PM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 35.0051,
+          "lng": 135.7741
+        },
+        "description": "Stroll along the willow-lined canal as traditional lanterns flicker on. One of the most romantic spots in all of Kyoto.",
+        "notes": "The Tatsumi Bridge area is the most photogenic section."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "gion-kappa",
+        "name": "Gion Kappa",
+        "nameJp": "祇園 かっぱ",
+        "time": "6:50 PM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 35.0042,
+          "lng": 135.7735
+        },
+        "description": "Enjoy traditional Kyoto obanzai home cooking and local sake at this cozy neighborhood izakaya.",
+        "notes": "Closed Sundays. Can get busy - try to arrive before 7 PM."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "page-one-gion",
+        "name": "Page One",
+        "nameJp": "ページワン",
+        "time": "8:00 PM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.0035,
+          "lng": 135.7740
+        },
+        "description": "End the evening at this hidden cocktail bar. Let the bartender craft you a seasonal Kyoto-inspired drink.",
+        "notes": "Small intimate space. Quiet conversation is appreciated."
+      }
+    ],
+    "tips": [
+      "Maiko sightings are most common between 5-6 PM along Hanamikoji",
+      "Never block, touch, or chase geiko or maiko for photos",
+      "Many Gion establishments are invitation-only - look for places with English menus outside",
+      "The side streets of Gion are where the real magic happens"
+    ]
+  },
+  {
+    "id": "gion-culture",
+    "neighborhoodId": "gion",
+    "title": "Gion Arts & Craft Afternoon",
+    "description": "Explore the cultural heart of Gion through its traditional crafts, galleries, and the historic Kennin-ji temple.",
     "duration": "2.5 hours",
     "distance": "1.5 km",
     "difficulty": "easy",
     "stops": [
       {
-        "type": "attraction",
-        "name": "Shimokitazawa Station Area",
-        "nameJp": "下北沢駅周辺",
-        "time": "17:00 PM",
+        "type": "temple",
+        "name": "Kennin-ji Temple",
+        "nameJp": "建仁寺",
+        "time": "1:00 PM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 35.0008,
+          "lng": 135.7722
+        },
+        "description": "Kyoto's oldest Zen temple, home to the famous Twin Dragons ceiling painting and stunning rock gardens.",
+        "notes": "¥600 entry. Often less crowded than other major temples. Don't miss the Wind and Thunder Gods screen."
+      },
+      {
+        "type": "shop",
+        "name": "Ichizawa Shinzaburo Hanpu",
+        "nameJp": "一澤信三郎帆布",
+        "time": "2:00 PM",
         "duration": "30 min",
         "coordinates": {
-          "lat": 35.6615,
-          "lng": 139.6681
+          "lat": 35.0028,
+          "lng": 135.7718
         },
-        "description": "Stroll through the evening streets as shops light up and locals emerge for the night.",
-        "notes": "Golden hour is beautiful here"
+        "description": "Browse handcrafted canvas bags made by this multi-generational Kyoto artisan family. Each bag is sewn by hand.",
+        "notes": "Unique Kyoto souvenir. Items sell out regularly."
       },
       {
         "type": "food",
-        "foodSpotId": "flamingo",
-        "name": "Flamingo",
-        "nameJp": "フラミンゴ",
-        "time": "18:00 PM",
-        "duration": "60 min",
+        "foodSpotId": "gion-tsujiri",
+        "name": "Gion Tsujiri",
+        "nameJp": "祇園辻利",
+        "time": "2:45 PM",
+        "duration": "30 min",
         "coordinates": {
-          "lat": 35.6612,
-          "lng": 139.6688
+          "lat": 35.0037,
+          "lng": 135.7747
         },
-        "description": "Standing izakaya popular with locals. Order yakitori and highballs like a regular.",
-        "notes": "Standing room only, very casual atmosphere"
+        "description": "Treat yourself to matcha soft serve or a parfait at this beloved Uji tea institution.",
+        "notes": "Try the exclusive Gion blend tea to take home."
       },
       {
         "type": "attraction",
-        "name": "Night Walk",
-        "nameJp": "夜の散歩",
-        "time": "19:30 PM",
+        "name": "Yasaka Shrine",
+        "nameJp": "八坂神社",
+        "time": "3:30 PM",
         "duration": "30 min",
         "coordinates": {
-          "lat": 35.6608,
-          "lng": 139.6670
+          "lat": 35.0036,
+          "lng": 135.7785
         },
-        "description": "Wander the backstreets and discover tiny bars and music venues lit by lanterns.",
-        "notes": "Some bars are regulars-only, but many welcome visitors"
+        "description": "End at Gion's guardian shrine. Walk through the vermillion gate and explore the grounds of this 1,350-year-old landmark.",
+        "notes": "Free entry. Pick up an omamori (charm) for a meaningful Kyoto souvenir."
       }
     ],
     "tips": [
-      "Bars and izakaya get busy after 7pm",
-      "Cash is king in this neighborhood",
-      "Don't be afraid to duck into small bars"
+      "Kennin-ji is a great alternative to the more crowded Kinkaku-ji",
+      "The streets between Kennin-ji and Hanamikoji have wonderful small galleries",
+      "This itinerary combines well with the evening Gion walk",
+      "Weekday afternoons are quietest for temple visits"
     ]
   },
   {
-    "id": "yanaka-heritage",
-    "neighborhoodId": "yanaka",
-    "title": "Old Tokyo Temple Walk",
-    "description": "Discover the charm of old Tokyo through temple grounds, traditional shops, and the famous Yanaka Ginza shopping street.",
+    "id": "fushimi-shrine",
+    "neighborhoodId": "fushimi",
+    "title": "Thousand Torii Gates Hike",
+    "description": "Hike through the mesmerizing tunnel of vermillion torii gates at Fushimi Inari Shrine, then refuel at a charming local cafe.",
     "duration": "3 hours",
-    "distance": "3 km",
-    "difficulty": "easy",
+    "distance": "4 km",
+    "difficulty": "moderate",
     "stops": [
       {
-        "type": "food",
-        "foodSpotId": "kayaba-coffee",
-        "name": "Kayaba Coffee",
-        "nameJp": "カヤバ珈琲",
-        "time": "9:00 AM",
-        "duration": "45 min",
-        "coordinates": {
-          "lat": 35.7225,
-          "lng": 139.7695
-        },
-        "description": "Start at this historic 1938 kissaten. Order the famous tamago sando and house blend.",
-        "notes": "Arrives early on weekends. Cash only."
-      },
-      {
         "type": "temple",
-        "name": "Yanaka Cemetery",
-        "nameJp": "谷中霊園",
-        "time": "10:00 AM",
-        "duration": "45 min",
+        "name": "Fushimi Inari Main Gate",
+        "nameJp": "伏見稲荷大社 本殿",
+        "time": "7:00 AM",
+        "duration": "20 min",
         "coordinates": {
-          "lat": 35.7215,
-          "lng": 139.7688
+          "lat": 34.9671,
+          "lng": 135.7727
         },
-        "description": "Peaceful cemetery with cherry blossom lined paths. Final resting place of the last shogun.",
-        "notes": "Beautiful during cherry blossom season"
-      },
-      {
-        "type": "temple",
-        "name": "Tennoji Temple",
-        "nameJp": "天王寺",
-        "time": "11:00 AM",
-        "duration": "30 min",
-        "coordinates": {
-          "lat": 35.7242,
-          "lng": 139.7665
-        },
-        "description": "Historic temple with a large bronze Buddha statue. Quiet and contemplative atmosphere.",
-        "notes": "Free entry"
+        "description": "Begin at the impressive main gate and inner shrine. Pay respects before starting your climb through the torii gates.",
+        "notes": "The shrine is open 24 hours and free. Early morning means almost no crowds."
       },
       {
         "type": "attraction",
-        "name": "Yanaka Ginza",
-        "nameJp": "谷中銀座",
-        "time": "11:45 AM",
-        "duration": "60 min",
+        "name": "Senbon Torii",
+        "nameJp": "千本鳥居",
+        "time": "7:30 AM",
+        "duration": "30 min",
         "coordinates": {
-          "lat": 35.7248,
-          "lng": 139.7668
+          "lat": 34.9676,
+          "lng": 135.7725
         },
-        "description": "Walk down the famous 'Sunset Steps' to this charming shopping street lined with traditional shops.",
-        "notes": "Many cats! Known as cat street. Great for street food."
+        "description": "Walk through the iconic double rows of tightly packed vermillion torii gates. The dappled light filtering through creates a dreamlike atmosphere.",
+        "notes": "The most photographed section. Even better in soft morning light."
+      },
+      {
+        "type": "viewpoint",
+        "name": "Yotsutsuji Intersection",
+        "nameJp": "四ツ辻",
+        "time": "8:15 AM",
+        "duration": "20 min",
+        "coordinates": {
+          "lat": 34.9639,
+          "lng": 135.7714
+        },
+        "description": "Rest at this panoramic viewpoint roughly halfway up the mountain. Stunning views of Kyoto spread out below.",
+        "notes": "Most visitors turn back here. Going higher means fewer people and more torii."
+      },
+      {
+        "type": "attraction",
+        "name": "Summit Trail",
+        "nameJp": "山頂への道",
+        "time": "8:45 AM",
+        "duration": "45 min",
+        "coordinates": {
+          "lat": 34.9612,
+          "lng": 135.7695
+        },
+        "description": "Continue the loop trail through smaller sub-shrines, fox statues, and quieter stretches of torii gates to the summit.",
+        "notes": "The full loop takes about 2 hours total. Bring water for the climb."
       },
       {
         "type": "food",
-        "foodSpotId": "yanaka-senbei",
-        "name": "Yanaka Senbei",
-        "nameJp": "谷中せんべい",
-        "time": "12:15 PM",
-        "duration": "15 min",
+        "foodSpotId": "vermillion-cafe",
+        "name": "Vermillion Cafe",
+        "nameJp": "バーミリオンカフェ",
+        "time": "9:45 AM",
+        "duration": "30 min",
         "coordinates": {
-          "lat": 35.7248,
-          "lng": 139.7668
+          "lat": 34.9673,
+          "lng": 135.7729
         },
-        "description": "Try fresh-grilled rice crackers on Yanaka Ginza. Watch them being made by hand.",
-        "notes": "Perfect street food snack"
+        "description": "Refuel with excellent espresso and a tofu bagel sandwich at this charming cafe near the shrine entrance.",
+        "notes": "The terrace has a great view of the shrine approach."
       }
     ],
     "tips": [
-      "Wear comfortable walking shoes",
-      "Best visited on weekday mornings to avoid crowds",
-      "Bring cash - many shops don't accept cards",
-      "Keep an eye out for local cats - they're everywhere!"
+      "Start before 8 AM for a crowd-free experience",
+      "Wear sturdy shoes - the trail has many stone steps",
+      "The full summit loop is about 4 km with 230m elevation gain",
+      "Fox statues (kitsune) are the shrine's messengers - look for the keys and jewels they carry"
     ]
   },
   {
-    "id": "yanaka-evening",
-    "neighborhoodId": "yanaka",
-    "title": "Craft Beer & Traditional Dinner",
-    "description": "Experience Yanaka's evening charm with craft beer and traditional kushikatsu in historic settings.",
-    "duration": "2.5 hours",
-    "distance": "1 km",
+    "id": "fushimi-sake",
+    "neighborhoodId": "fushimi",
+    "title": "Sake Brewery District Tour",
+    "description": "Explore Kyoto's historic sake-brewing heartland along scenic canals, sampling fresh sake and yakitori at legendary local spots.",
+    "duration": "3 hours",
+    "distance": "2 km",
     "difficulty": "easy",
     "stops": [
       {
-        "type": "food",
-        "foodSpotId": "yanaka-beer-hall",
-        "name": "Yanaka Beer Hall",
-        "nameJp": "谷中ビアホール",
-        "time": "17:00 PM",
-        "duration": "60 min",
+        "type": "attraction",
+        "name": "Fushimi Sake District Canal",
+        "nameJp": "伏見酒蔵の町並み",
+        "time": "2:00 PM",
+        "duration": "30 min",
         "coordinates": {
-          "lat": 35.7235,
-          "lng": 139.7672
+          "lat": 34.9295,
+          "lng": 135.7595
         },
-        "description": "Start with Japanese craft beers in a renovated traditional house. Try a flight to sample varieties.",
-        "notes": "Indoor and outdoor seating available"
+        "description": "Start with a scenic walk along the historic canal lined with white-walled sake breweries. The water here is prized for brewing.",
+        "notes": "The Horikawa canal area is particularly photogenic with willow trees."
       },
       {
         "type": "attraction",
-        "name": "Evening Stroll",
-        "nameJp": "夕方の散歩",
-        "time": "18:15 PM",
-        "duration": "15 min",
+        "name": "Gekkeikan Okura Sake Museum",
+        "nameJp": "月桂冠大倉記念館",
+        "time": "2:45 PM",
+        "duration": "45 min",
         "coordinates": {
-          "lat": 35.7240,
-          "lng": 139.7673
+          "lat": 34.9278,
+          "lng": 135.7573
         },
-        "description": "Walk through the quiet evening streets as temple bells ring and lanterns light up.",
-        "notes": "Golden hour photography opportunities"
+        "description": "Tour the museum of one of Japan's oldest sake brewers (est. 1637). Learn the brewing process and enjoy tastings.",
+        "notes": "¥600 entry includes 3 sake tastings. English pamphlets available."
       },
       {
         "type": "food",
-        "foodSpotId": "hatsune-ya",
-        "name": "Hatsune-ya",
-        "nameJp": "はつね家",
-        "time": "18:45 PM",
-        "duration": "75 min",
+        "foodSpotId": "kizakura-kappa-country",
+        "name": "Kizakura Kappa Country",
+        "nameJp": "黄桜カッパカントリー",
+        "time": "3:45 PM",
+        "duration": "45 min",
         "coordinates": {
-          "lat": 35.7238,
-          "lng": 139.7675
+          "lat": 34.9291,
+          "lng": 135.7585
         },
-        "description": "End with kushikatsu dinner in a century-old building. Order the assorted set and seasonal specials.",
-        "notes": "Reservations recommended on weekends"
+        "description": "Visit the Kizakura sake gallery and restaurant. Try a tasting flight and the unique sake-lees ice cream.",
+        "notes": "The attached microbrewery also makes craft beer if you want variety."
+      },
+      {
+        "type": "food",
+        "foodSpotId": "torisei",
+        "name": "Torisei",
+        "nameJp": "鳥せい本店",
+        "time": "4:45 PM",
+        "duration": "60 min",
+        "coordinates": {
+          "lat": 34.9287,
+          "lng": 135.7580
+        },
+        "description": "End at this legendary yakitori spot inside a converted brewery. Order charcoal-grilled skewers paired with their house draft sake straight from the tank.",
+        "notes": "The Tokusei Genshu (unpasteurized draft sake) is only available here. A must-try."
       }
     ],
     "tips": [
-      "This itinerary works best Thursday-Saturday",
-      "Both spots can fill up, consider arriving right when they open",
-      "The neighborhood feels very different at night - quiet and atmospheric"
+      "Fushimi's water is naturally filtered through underground granite - perfect for sake",
+      "This itinerary pairs perfectly with a morning Fushimi Inari hike",
+      "Most breweries are closed on weekends - check schedules in advance",
+      "Pace your sake tasting - the afternoon is long and delicious"
     ]
   }
 ]

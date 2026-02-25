@@ -19,7 +19,7 @@ export interface FoodSpot {
   id: string;
   name: string;
   nameJp?: string;
-  type: 'cafe' | 'restaurant' | 'izakaya' | 'ramen' | 'street-food' | 'bakery' | 'bar';
+  type: 'cafe' | 'restaurant' | 'izakaya' | 'ramen' | 'street-food' | 'bakery' | 'bar' | 'teahouse';
   cuisine: string;
   priceRange: '¥' | '¥¥' | '¥¥¥' | '¥¥¥¥';
   neighborhoodId: string;

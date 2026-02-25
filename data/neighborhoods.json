@@ -1,28 +1,54 @@
 [
   {
-    "id": "shimokitazawa",
-    "name": "Shimokitazawa",
-    "nameJp": "下北沢",
-    "description": "A bohemian neighborhood known for its vintage shops, indie theaters, cozy cafes, and vibrant youth culture. The winding streets are perfect for aimless wandering.",
-    "bestTime": "Afternoon to evening",
-    "walkingTime": "2-3 hours",
-    "vibe": ["artsy", "vintage", "cafe-culture", "indie", "bohemian"],
+    "id": "higashiyama",
+    "name": "Higashiyama",
+    "nameJp": "東山",
+    "description": "Kyoto's most atmospheric historic district, where narrow stone-paved lanes wind past wooden machiya townhouses, centuries-old temples, and traditional tea shops. The preserved streets of Ninenzaka and Sannenzaka offer a glimpse into old Japan.",
+    "bestTime": "Early morning or late afternoon",
+    "walkingTime": "3-4 hours",
+    "vibe": ["historic", "temples", "traditional", "scenic", "photogenic"],
     "coordinates": {
-      "lat": 35.6615,
-      "lng": 139.6681
+      "lat": 34.9984,
+      "lng": 135.7813
     }
   },
   {
-    "id": "yanaka",
-    "name": "Yanaka",
-    "nameJp": "谷中",
-    "description": "One of Tokyo's few districts to survive WWII bombing, Yanaka retains the atmosphere of old Tokyo with its traditional shops, temples, and narrow streets. Famous for its charming cat culture and street food.",
+    "id": "arashiyama",
+    "name": "Arashiyama",
+    "nameJp": "嵐山",
+    "description": "A scenic district on Kyoto's western outskirts, famous for its iconic bamboo grove, the Togetsukyo Bridge, and lush mountain scenery. Temples, riverside cafes, and monkey parks make it perfect for a full day of exploration.",
     "bestTime": "Morning to early afternoon",
-    "walkingTime": "2-3 hours",
-    "vibe": ["traditional", "temples", "cats", "old-tokyo", "peaceful"],
+    "walkingTime": "3-4 hours",
+    "vibe": ["nature", "bamboo", "scenic", "riverside", "serene"],
     "coordinates": {
-      "lat": 35.7243,
-      "lng": 139.7678
+      "lat": 35.0094,
+      "lng": 135.6672
+    }
+  },
+  {
+    "id": "gion",
+    "name": "Gion",
+    "nameJp": "祇園",
+    "description": "Kyoto's legendary geisha district, where traditional wooden machiya line the willow-draped streets along the Shirakawa canal. At dusk, you may spot maiko hurrying to their evening engagements in this beautifully preserved quarter.",
+    "bestTime": "Late afternoon to evening",
+    "walkingTime": "2-3 hours",
+    "vibe": ["geisha", "nightlife", "elegant", "traditional", "atmospheric"],
+    "coordinates": {
+      "lat": 35.0037,
+      "lng": 135.7746
+    }
+  },
+  {
+    "id": "fushimi",
+    "name": "Fushimi",
+    "nameJp": "伏見",
+    "description": "A historic sake-brewing district south of central Kyoto, home to the mesmerizing Fushimi Inari Shrine with its thousands of vermillion torii gates. Canal-side streets are lined with sake breweries, izakayas, and charming local shops.",
+    "bestTime": "Early morning (shrine) or afternoon (sake district)",
+    "walkingTime": "3-4 hours",
+    "vibe": ["shrines", "sake", "torii-gates", "local", "spiritual"],
+    "coordinates": {
+      "lat": 34.9671,
+      "lng": 135.7727
     }
   }
 ]

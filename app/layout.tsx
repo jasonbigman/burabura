@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Burabura - Japan Travel Itineraries",
-  description: "Discover Tokyo neighborhoods through walking, exploring, and finding good food",
+  title: "Burabura - Kyoto Travel Itineraries",
+  description: "Discover Kyoto's timeless neighborhoods through walking, temples, and incredible food",
 };
 
 export default function RootLayout({
